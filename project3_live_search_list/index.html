@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project 3 - Live Search List</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Live Search</h1>
+
+    <input type="text" id="search" placeholder="Search fruit...">
+
+    <ul id="list">
+      <li data-detail="Apple is a sweet red fruit.">Apple</li>
+      <li data-detail="Banana is yellow and rich in potassium.">Banana</li>
+      <li data-detail="Orange is a citrus fruit with vitamin C.">Orange</li>
+      <li data-detail="Mango is a tropical sweet fruit.">Mango</li>
+      <li data-detail="Pineapple is juicy and sour-sweet.">Pineapple</li>
+
+      <li data-detail="ផ្លែចេក ជាផ្លែឈើមានប្រយោជន៍ និងផ្តល់ថាមពល។">ផ្លែចេក</li>
+      <li data-detail="ស្វាយ ជាផ្លែឈើពេញនិយមនៅកម្ពុជា មានរសជាតិផ្អែម។">ស្វាយ</li>
+      <li data-detail="ទំពាំងបាយជូ មានរសជាតិផ្អែម និងមានវីតាមីន។">ទំពាំងបាយជូ</li>
+      <li data-detail="ម្នាស់ មានរសជាតិជូរផ្អែម និងជួយរំលាយអាហារ។">ម្នាស់</li>
+      <li data-detail="ក្រូចឆ្មារ ជាផ្លែឈើសំបូរវីតាមីន C។">ក្រូចឆ្មារ</li>
+    </ul>
+
+    <!-- Detail Box -->
+    <div id="detailBox" class="detail hidden">
+      <h2 id="detailTitle"></h2>
+      <p id="detailText"></p>
+      <button id="closeDetail">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
